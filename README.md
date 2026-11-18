@@ -8,7 +8,7 @@
 ---
 
 ### So who am I?
-CS with AI student (graduated July 2026) with actual experience in competitive intelligence, Data pipelines, AI and NLP. I have been building since I was a kid and I believe that real world ML requires a lot of work before a model ever considers production.
+CS with AI grad with actual experience in competitive intelligence, Data pipelines, AI and NLP. I have been building since I was a kid and believe that real world ML requires a lot of work before a model goes to production.
 
 ### Tools that I use
 
@@ -22,7 +22,7 @@ REST API · MLOps · Git workflows
 
 ### Fun fact
 - I love playing and developing new games
-- I don't drink coffee/tea
+- Open minded
 - Love exploring new places, cultures, and experiences
 - Always hungry to learn >:)
 
