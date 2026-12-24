@@ -1,14 +1,14 @@
 <h1 align="center">Hello there! I'm Mano Rakshitha</h1>
 
 <p align="center">
-  <b>CS with AI grad · Build-first mindset · Ships fast</b><br/>
+  <b> Working as a Software Engineer · CS with AI grad · Build-first mindset</b><br/>
   I work with foundational ML groundwork as in data pipelines, models, preprocessing so teams can focus on scaling what works.
 </p>
 
 ---
 
 ### So who am I?
-CS with AI grad with actual experience in competitive intelligence, Data pipelines, AI and NLP. I have been building since I was a kid and believe that real world ML requires a lot of work before a model goes to production.
+A software engineer + CS with AI grad with actual experience in python automation, data pipelines, AI and NLP. I have been building since I was a kid and believe that real world ML requires a lot of work before a model goes to production.
 
 ### Tools that I use
 
